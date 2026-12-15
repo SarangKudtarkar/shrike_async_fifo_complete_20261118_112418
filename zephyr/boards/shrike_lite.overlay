@@ -1,0 +1,15 @@
+/*
+ * Verify the SPI0 pinctrl configuration against the installed
+ * Shrike Lite board DTS before building.
+ *
+ * Required RP2040 signals:
+ *   GPIO2 = SPI SCLK
+ *   GPIO3 = SPI MOSI
+ *   GPIO0 = SPI MISO
+ *
+ * GPIO1 is controlled manually as chip select.
+ */
+
+&spi0 {
+    status = "okay";
+};
